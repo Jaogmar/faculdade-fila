@@ -1,0 +1,34 @@
+# Build do Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# VS Code
+.vscode/
+
+# Maven wrapper (opcional)
+.mvn/wrapper/maven-wrapper.jar
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
